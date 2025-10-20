@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Финансы — Дашборд</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Финансы</div>
+    <nav class="menu">
+      <a>Расход</a><a>Доход</a><a>Категории</a><a>Счета (2 645.00)</a>
+    </nav>
+    <button class="add">+ Добавить</button>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <div>
+        <h1>Добро пожаловать, пользователь!</h1>
+        <p class="muted">Ваш персональный финансовый дашборд — обзор расходов, доходов, счетов и быстрые действия.</p>
+        <div class="actions">
+          <button class="primary">Новая транзакция</button>
+          <button class="ghost">Добавить счёт</button>
+          <button class="ghost">Категории</button>
+        </div>
+      </div>
+      <div class="balance">
+        <div class="muted">Баланс по счетам</div>
+        <div class="bal">2 645.00 TJS</div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="card red">
+        <div class="small muted">Расходы (30 дней)</div>
+        <div class="big">350.00</div>
+        <div class="muted small">Категория: ужин</div>
+      </div>
+      <div class="card green">
+        <div class="small muted">Доходы (30 дней)</div>
+        <div class="big">1 500.00</div>
+        <div class="muted small">Источник: -</div>
+      </div>
+      <div class="card">
+        <div class="small muted">Активные счета</div>
+        <div class="big">4</div>
+        <div class="muted small">Последнее: Alif</div>
+      </div>
+      <div class="card">
+        <div class="small muted">Предстоящие</div>
+        <div class="big">0</div>
+        <div class="muted small">Планируемые расходы/напоминания</div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="panel">
+        <h3>Быстрые действия</h3>
+        <ul class="quick">
+          <li>Добавить расход <span class="sign minus">-</span></li>
+          <li>Добавить доход <span class="sign plus">+</span></li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h3>Последние транзакции</h3>
+          <a class="link">Все</a>
+        </div>
+        <table class="tx">
+          <thead>
+            <tr><th>Дата</th><th>Описание</th><th>Категория</th><th>Счёт</th><th>Сумма</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>20.10.2025</td><td>-</td><td>Зарплата</td><td>Alif</td><td class="green">+1 500.00</td></tr>
+            <tr><td>18.10.2025</td><td>Кафе</td><td>Ужин</td><td>Alif</td><td class="red">-350.00</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
